@@ -17,6 +17,18 @@
       if (e.key === "Escape" && menu.classList.contains("abierto")) { menu.classList.remove("abierto"); hamb.setAttribute("aria-expanded", "false"); hamb.focus(); }
     });
   }
+  /* mega menú de servicios */
+  var ddb = d.querySelector(".dd-btn"), mega = d.getElementById("mega");
+  if (ddb && mega) {
+    var abrir = function (v) { mega.classList.toggle("abierto", v); ddb.setAttribute("aria-expanded", v ? "true" : "false"); };
+    ddb.addEventListener("click", function (e) { e.stopPropagation(); abrir(!mega.classList.contains("abierto")); });
+    var esEscritorio = window.matchMedia("(min-width: 1061px) and (hover: hover)");
+    var dd = ddb.parentNode, t;
+    dd.addEventListener("mouseenter", function () { if (esEscritorio.matches) { clearTimeout(t); abrir(true); } });
+    dd.addEventListener("mouseleave", function () { if (esEscritorio.matches) { t = setTimeout(function () { abrir(false); }, 180); } });
+    d.addEventListener("click", function (e) { if (esEscritorio.matches && !dd.contains(e.target)) abrir(false); });
+    d.addEventListener("keydown", function (e) { if (e.key === "Escape" && mega.classList.contains("abierto")) { abrir(false); ddb.focus(); } });
+  }
   var cab = d.querySelector(".cab");
   var onScroll = function () { if (cab) cab.classList.toggle("con-scroll", window.scrollY > 8); };
   window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
@@ -67,13 +79,9 @@
     gsap.utils.toArray("[data-rev]").forEach(function (el) {
       gsap.to(el, { opacity: 1, y: 0, duration: .7, ease: "power3.out", scrollTrigger: { trigger: el, start: "top 88%", once: true } });
     });
-    /* efecto protagonista: la máscara pentagonal del logo se abre con el scroll */
-    var ABIERTO = "polygon(50% -45%, 150% 25%, 125% 150%, -25% 150%, -50% 25%)";
-    gsap.utils.toArray("[data-penta-abre]").forEach(function (el) {
-      var enHero = !!el.closest(".hero");
-      gsap.to(el, { clipPath: ABIERTO, ease: "none", scrollTrigger: { trigger: el, start: enHero ? "top top+=90" : "top 70%", end: enHero ? "bottom top+=90" : "bottom 35%", scrub: .6 } });
-      var img = el.querySelector("img");
-      if (img) gsap.fromTo(img, { scale: 1.08 }, { scale: 1, ease: "none", scrollTrigger: { trigger: el, start: "top 80%", end: "bottom 30%", scrub: .6 } });
+    /* las fotos entran suave al hacer scroll */
+    gsap.utils.toArray("[data-foto] img").forEach(function (img) {
+      gsap.fromTo(img, { scale: 1.06 }, { scale: 1, ease: "none", scrollTrigger: { trigger: img, start: "top 90%", end: "bottom 40%", scrub: .6 } });
     });
   }
   if (d.readyState === "complete") animar(); else window.addEventListener("load", animar);
