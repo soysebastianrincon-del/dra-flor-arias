@@ -12,7 +12,7 @@ Principios: diagnóstico dermatológico antes de cualquier procedimiento estéti
 - [Contacto y ubicación](https://soysebastianrincon-del.github.io/dra-flor-arias/contacto/)
 
 ## Servicios y precios (COP)
-- [Consulta dermatológica](https://soysebastianrincon-del.github.io/dra-flor-arias/dermatologia-clinica/consulta-dermatologica/): $200.000
+- [Consulta dermatológica](https://soysebastianrincon-del.github.io/dra-flor-arias/dermatologia-clinica/consulta-dermatologica/): $220.000 (primera vez), $130.000 (control)
 - [Protocolo de acné](https://soysebastianrincon-del.github.io/dra-flor-arias/dermatologia-clinica/acne/): previa valoración médica
 - [Protocolo de rosácea](https://soysebastianrincon-del.github.io/dra-flor-arias/dermatologia-clinica/rosacea/): previa valoración médica
 - [Protocolo de melasma y manchas](https://soysebastianrincon-del.github.io/dra-flor-arias/dermatologia-clinica/melasma-y-manchas/): previa valoración médica
@@ -27,25 +27,25 @@ Principios: diagnóstico dermatológico antes de cualquier procedimiento estéti
 - [Remoción de tatuajes](https://soysebastianrincon-del.github.io/dra-flor-arias/dermatologia-clinica/remocion-de-tatuajes/): previa valoración médica
 - [Manejo de queloides](https://soysebastianrincon-del.github.io/dra-flor-arias/dermatologia-clinica/manejo-de-queloides/): previa valoración médica
 - [Retiro de lesiones benignas](https://soysebastianrincon-del.github.io/dra-flor-arias/dermatologia-clinica/retiro-de-lesiones-benignas/): previa valoración médica
-- [Biopsia de piel](https://soysebastianrincon-del.github.io/dra-flor-arias/dermatologia-clinica/biopsia-de-piel/): $370.000
-- [Limpieza facial dermatológica](https://soysebastianrincon-del.github.io/dra-flor-arias/dermocosmetica/limpieza-facial-dermatologica/): $220.000
+- [Biopsia de piel](https://soysebastianrincon-del.github.io/dra-flor-arias/dermatologia-clinica/biopsia-de-piel/): $400.000
+- [Limpieza facial dermatológica](https://soysebastianrincon-del.github.io/dra-flor-arias/dermocosmetica/limpieza-facial-dermatologica/): $230.000
 - [Piel de oro](https://soysebastianrincon-del.github.io/dra-flor-arias/dermocosmetica/piel-de-oro/): previa valoración médica
 - [Derma Oxygen](https://soysebastianrincon-del.github.io/dra-flor-arias/dermocosmetica/derma-oxygen/): $350.000
-- [Hidratación facial](https://soysebastianrincon-del.github.io/dra-flor-arias/dermocosmetica/hidratacion-facial/): $250.000
-- [Peeling dermatológico](https://soysebastianrincon-del.github.io/dra-flor-arias/dermocosmetica/peeling-dermatologico/): $250.000
-- [Lhala Peel](https://soysebastianrincon-del.github.io/dra-flor-arias/dermocosmetica/lhala-peel/): $250.000
-- [Oxigenoterapia facial](https://soysebastianrincon-del.github.io/dra-flor-arias/dermocosmetica/oxigenoterapia/): $250.000
-- [Toxina botulínica](https://soysebastianrincon-del.github.io/dra-flor-arias/medicina-estetica/toxina-botulinica/): $1.200.000 – $1.300.000
-- [Ácido hialurónico](https://soysebastianrincon-del.github.io/dra-flor-arias/medicina-estetica/acido-hialuronico/): $900.000 – $1.400.000
-- [Bioestimuladores de colágeno](https://soysebastianrincon-del.github.io/dra-flor-arias/medicina-estetica/bioestimuladores-de-colageno/): $2.100.000 – $3.800.000
+- [Hidratación facial](https://soysebastianrincon-del.github.io/dra-flor-arias/dermocosmetica/hidratacion-facial/): $200.000
+- [Peeling dermatológico](https://soysebastianrincon-del.github.io/dra-flor-arias/dermocosmetica/peeling-dermatologico/): $270.000
+- [Lhala Peel](https://soysebastianrincon-del.github.io/dra-flor-arias/dermocosmetica/lhala-peel/): $270.000
+- [Oxigenoterapia facial](https://soysebastianrincon-del.github.io/dra-flor-arias/dermocosmetica/oxigenoterapia/): $270.000
+- [Líneas de expresión](https://soysebastianrincon-del.github.io/dra-flor-arias/medicina-estetica/lineas-de-expresion/): previa valoración médica
+- [Ácido hialurónico](https://soysebastianrincon-del.github.io/dra-flor-arias/medicina-estetica/acido-hialuronico/): $1.400.000 por jeringa de 1 ml
+- [Bioestimuladores de colágeno](https://soysebastianrincon-del.github.io/dra-flor-arias/medicina-estetica/bioestimuladores-de-colageno/): $2.300.000 – $3.500.000
 - [Consulta de alopecia](https://soysebastianrincon-del.github.io/dra-flor-arias/tratamientos-capilares/consulta-de-alopecia/): previa valoración médica
 - [Regeneración capilar con exosomas](https://soysebastianrincon-del.github.io/dra-flor-arias/tratamientos-capilares/exosomas-capilares/): previa valoración médica
-- [Mesoterapia capilar](https://soysebastianrincon-del.github.io/dra-flor-arias/tratamientos-capilares/mesoterapia-capilar/): $350.000
+- [Mesoterapia capilar](https://soysebastianrincon-del.github.io/dra-flor-arias/tratamientos-capilares/mesoterapia-capilar/): $450.000
 - [Mesoject Gun](https://soysebastianrincon-del.github.io/dra-flor-arias/tratamientos-capilares/mesoject-gun/): previa valoración médica
 - [Lifting Plus (ultrasonido microfocalizado)](https://soysebastianrincon-del.github.io/dra-flor-arias/tecnologias/lifting-ultrasonido-microfocalizado/): previa valoración médica
 - [Láser de picosegundos](https://soysebastianrincon-del.github.io/dra-flor-arias/tecnologias/laser-de-picosegundos/): previa valoración médica
-- [Láser CO2](https://soysebastianrincon-del.github.io/dra-flor-arias/tecnologias/laser-co2/): previa valoración médica
+- [Láser CO2](https://soysebastianrincon-del.github.io/dra-flor-arias/tecnologias/laser-co2/): $600.000 por sesión (fraccionado)
 - [Depilación láser](https://soysebastianrincon-del.github.io/dra-flor-arias/tecnologias/depilacion-laser/): previa valoración médica
-- [Nanopore microagujas](https://soysebastianrincon-del.github.io/dra-flor-arias/tecnologias/nanopore-microagujas/): previa valoración médica
+- [Nanopore microagujas](https://soysebastianrincon-del.github.io/dra-flor-arias/tecnologias/nanopore-microagujas/): $500.000 por sesión
 - [Radiofrecuencia con microagujas](https://soysebastianrincon-del.github.io/dra-flor-arias/tecnologias/radiofrecuencia-con-microagujas/): previa valoración médica
-- [Medicina biorreguladora y sueroterapia](https://soysebastianrincon-del.github.io/dra-flor-arias/sueroterapia/): $270.000
+- [Medicina biorreguladora y sueroterapia](https://soysebastianrincon-del.github.io/dra-flor-arias/sueroterapia/): $300.000
